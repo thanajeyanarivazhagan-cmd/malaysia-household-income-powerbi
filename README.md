@@ -2,7 +2,7 @@
 Power BI dashboard analysing Malaysian household income by district, 2019-2024
 # Malaysia Household Income Analysis by District (2019-2024)
 
-A 4-page Power BI dashboard analysing median household income across 154 Malaysian districts, built for my Digital Economy Technology course at UTAR.
+A 4-page Power BI dashboard analysing median household income across 151 Malaysian districts, built for my Digital Economy Technology course at UTAR.
 
 ## Questions
 - Which districts have the highest and lowest incomes?
